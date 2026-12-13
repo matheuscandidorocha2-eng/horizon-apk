@@ -12,7 +12,12 @@ jobs:
       - name: Criar projeto Android
         run: |
           mkdir -p app/src/main/assets app/src/main/java/br/horizon/street
-          cp *.html app/src/main/assets/index.html
+          cp horizon-v2*.html app/src/main/assets/index.html
+          mkdir -p app/src/main/res/drawable ~/.android
+          cp icone*.png app/src/main/res/drawable/icon.png
+          echo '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' | base64 -d > ~/.android/debug.keystore
+          curl -fL https://cdnjs.cloudflare.com/ajax/libs/peerjs/1.5.4/peerjs.min.js -o app/src/main/assets/peerjs.min.js
+          sed -i 's#https://cdnjs.cloudflare.com/ajax/libs/peerjs/1.5.4/peerjs.min.js#peerjs.min.js#' app/src/main/assets/index.html
           curl -fL https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js -o app/src/main/assets/three.min.js
           sed -i 's#https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js#three.min.js#' app/src/main/assets/index.html
           cat > settings.gradle <<'X'
@@ -26,13 +31,14 @@ jobs:
           android {
             namespace 'br.horizon.street'
             compileSdk 34
-            defaultConfig { applicationId 'br.horizon.street'; minSdk 24; targetSdk 34; versionCode 1; versionName '1.0' }
+            defaultConfig { applicationId 'br.horizon.street'; minSdk 24; targetSdk 34; versionCode ${{ github.run_number }}0; versionName '2.0' }
           }
           X
           cat > app/src/main/AndroidManifest.xml <<'X'
           <manifest xmlns:android="http://schemas.android.com/apk/res/android">
             <uses-permission android:name="android.permission.VIBRATE"/>
-            <application android:label="Horizon Street" android:hardwareAccelerated="true">
+            <uses-permission android:name="android.permission.INTERNET"/>
+            <application android:icon="@drawable/icon" android:label="Horizon Street" android:hardwareAccelerated="true">
               <activity android:name=".MainActivity" android:exported="true"
                 android:screenOrientation="sensorLandscape"
                 android:configChanges="orientation|screenSize|keyboardHidden"
@@ -49,6 +55,8 @@ jobs:
           package br.horizon.street;
           import android.app.Activity;
           import android.os.Bundle;
+          import android.view.KeyEvent;
+          import android.view.MotionEvent;
           import android.webkit.WebView;
           import android.webkit.WebSettings;
           public class MainActivity extends Activity {
@@ -68,6 +76,22 @@ jobs:
             @Override public void onWindowFocusChanged(boolean f) {
               super.onWindowFocusChanged(f);
               if (f) w.setSystemUiVisibility(5894);
+            }
+            @Override public boolean dispatchKeyEvent(KeyEvent e) {
+              if (KeyEvent.isGamepadButton(e.getKeyCode()) || (e.getSource() & 0x401) == 0x401) {
+                if (e.getRepeatCount() == 0) w.evaluateJavascript("nativeBtn(" + e.getKeyCode() + "," + (e.getAction() == 0) + ")", null);
+                return true;
+              }
+              return super.dispatchKeyEvent(e);
+            }
+            @Override public boolean dispatchGenericMotionEvent(MotionEvent m) {
+              if ((m.getSource() & 0x01000010) != 0x01000010) return super.dispatchGenericMotionEvent(m);
+              float x = m.getAxisValue(0), hx = m.getAxisValue(15);
+              if (Math.abs(hx) > 0.5f) x = hx;
+              float rt = Math.max(m.getAxisValue(18), m.getAxisValue(22));
+              float lt = Math.max(m.getAxisValue(17), m.getAxisValue(23));
+              w.evaluateJavascript("nativePad(" + x + "," + rt + "," + lt + "," + m.getAxisValue(16) + ")", null);
+              return true;
             }
             @Override public void onBackPressed() { w.evaluateJavascript("press('escape')", null); }
             @Override protected void onPause() { super.onPause(); w.onPause(); }
